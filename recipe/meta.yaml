@@ -1,5 +1,5 @@
 {% set name = "scikit-mol" %}
-{% set version = "0.7.0" %}
+{% set version = "0.8.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/scikit_mol-{{ version }}.tar.gz
-  sha256: 1cb5a3e1ab9ee736f9246fb2c7e222bb2a75cc6b61f8a8c5c50b2017e158693b
+  sha256: 511c60013277be57b2781d57092a696506d057eae4c8cf5c70e5b53d5aba6052
 
 build:
   noarch: python
